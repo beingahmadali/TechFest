@@ -1,0 +1,132 @@
+/* Muhammad Ahmad Ali | 2601616 | BSSE-eve-A */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+  color: #222;
+  line-height: 1.5;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 8%;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.nav-logo img {
+  border-radius: 20px;
+}
+
+.nav-list {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-list a {
+  text-decoration: none;
+  color: #222;
+}
+
+.hero {
+  text-align: center;
+  padding: 70px 20px;
+  background: #e9eef5;
+}
+
+.btn,
+.track-card button,
+#toggle-btn {
+  display: inline-block;
+  padding: 8px 16px;
+  background: #0d6efd;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+#about,
+#info-lists,
+#media {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+#tracks {
+  max-width: 1000px;
+  margin: 30px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.track-card {
+  background: #fff;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: transform 0.2s;
+}
+
+.track-card:hover {
+  transform: translateY(-3px);
+}
+
+.track-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.lists-grid {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 20px;
+}
+
+#notices {
+  background: #fff;
+  padding: 16px;
+  border-radius: 6px;
+}
+
+#footer {
+  text-align: center;
+  padding: 24px;
+  background: #222;
+  color: #fff;
+  margin-top: 40px;
+}
+
+@media (max-width: 992px) {
+  #tracks {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  #tracks {
+    grid-template-columns: 1fr;
+  }
+  .lists-grid {
+    flex-direction: column;
+  }
+}
